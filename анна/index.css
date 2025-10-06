@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body{
+    width: 1200px;
+    margin: auto;
+    font-family:'Open Sans';
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 30px;
+}
+.question{
+    background-color: #33836e;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+}
+.phone{
+    font-weight: bold;
+    display: black;
+}
+.search{
+    width: 427px;
+    border: none;
+    font-size: 16px;
+    background-color: #2F2B430A;
+    border-radius: 10px;
+    padding: 10px;
+}
+.info{
+    display: grid;
+    color: gray;
+}
+.bell{
+    box-sizing: border-box;
+    padding: 10px 20px;
+    border: 1px solid rgba(47, 43, 67, 0.15);
+    border-radius: 10px;
+}
+.menu{
+    margin-top: 30px;
+}
+.bell{
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+color: #140A32;
+text-decoration: none;
+}
+.tg{
+box-sizing: border-box;
+align-items: center;
+padding: 10px 20px;
+border: 1px solid rgba(47, 43, 67, 0.15);
+border-radius: 10px;
+
+}
+a{
+color: #140A32;
+text-decoration: none;
+}
+.main {
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+position: absolute;
+}
